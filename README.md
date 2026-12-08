@@ -19,6 +19,6 @@ I'm a Sr. Developer at Creed Talent Agency. I work on open source full-time, bui
 
 ## Support the work
 
-If any of my projects help you or your team, [consider supporting]( patreon.com/toowoke). Your support helps me keep building and maintaining these tools.
+If any of my projects help you or your team, [consider supporting](https://www.patreon.com/toowoke). Your support helps me keep building and maintaining these tools.
 
 [X](https://twitter.com/toowokee) · [LinkedIn](https://www.linkedin.com/in/bostondwhite)
