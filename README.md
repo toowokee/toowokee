@@ -1,25 +1,5 @@
 # Hey, I'm Woke 👋
 
-p align="center">
-  <a href="https://github.com/toowokee/toowokee">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=Creator+of+PraisonAI+Framework;%231+on+GitHub+Trending;Building+the+Future+of+AI+Agents;Open+Source+AI+Enthusiast" alt="Typing SVG" />
-  </a>
-</p>
-
-<!-- Badges -->
-<p align="center">
-  <a href="https://trendshift.io/developers/9425" target="_blank"><img src="https://trendshift.io/api/badge/developers/9425" alt="MervinPraison | Trendshift" width="250" height="55"/></a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/GitHub_Trending-%231-gold?style=for-the-badge&logo=github" alt="#1 Trending"/>
-  <img src="https://img.shields.io/github/stars/MervinPraison/PraisonAI?style=for-the-badge&logo=github&label=PraisonAI%20Stars&color=6C63FF" alt="Stars"/>
-  <img src="https://komarev.com/ghpvc/?username=MervinPraison&color=6C63FF&style=for-the-badge&label=Profile+Views" alt="Profile Views"/>
-</p>
-
-
-
-## About Me
 I'm a Sr. Developer at Creed Talent Agency. I work on open source full-time, building tools for the web, Python bots, and AI-powered applications.
 
 ## What I'm building
