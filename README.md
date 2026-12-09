@@ -1,10 +1,5 @@
 # Hey, I'm Woke 👋
 
-<p align="center">
-  <a href="https://github.com/MervinPraison/PraisonAI">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=Creator+of+PraisonAI+Framework;%231+on+GitHub+Trending;Building+the+Future+of+AI+Agents;Open+Source+AI+Enthusiast" alt="Typing SVG" />
-  </a>
-</p>
 
 I'm a Sr. Developer at Creed Talent Agency. I work on open source full-time, building tools for the web, Python bots, and AI-powered applications.
 
