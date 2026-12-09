@@ -30,5 +30,5 @@ If any of my projects help you or your team, [consider supporting](https://www.p
 
 <p align="left">
   <a href="https://twitter.com/toowokee"><img src="https://img.shields.io/badge/Twitter-@toowokee-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/></a>
-  <a href="https://linkedin.com/in/bostondwhite"><img src="https://img.shields.io/badge/LinkedIn-mervinpraison-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://linkedin.com/in/bostondwhite"><img src="https://img.shields.io/badge/LinkedIn-Bostondwhite-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 
