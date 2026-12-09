@@ -29,6 +29,6 @@ If any of my projects help you or your team, [consider supporting](https://www.p
 ## 🤝 Connect With Me
 
 <p align="left">
-  <a href="https://twitter.com/toowokee"><img src="[https://img.shields.io/badge/Twitter-@MervinPraison-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white](https://img.shields.io/badge/toowoke?style=social&link=https%3A%2F%2Ftwitter.com%2Ftoowokee)"/></a>
+  <a href="https://twitter.com/toowokee"><img src="[https://img.shields.io/badge/toowoke?style=social&link=https%3A%2F%2Ftwitter.com%2Ftoowokee]"/></a>
   <a href="https://linkedin.com/in/bostondwhite"><img src="https://img.shields.io/badge/LinkedIn-mervinpraison-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 
