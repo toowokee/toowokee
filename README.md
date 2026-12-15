@@ -19,6 +19,9 @@ I'm a Sr. Developer at Creed Talent Agency. I work on open source full-time, bui
   <a href="https://react.dev/"><img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/></a>
   <a href="https://isocpp.org/">
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/></a>
+  <a href="https://www.rust-lang.org/">
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust"/>
+</a>
 </p>
 
 **DevOps & Cloud**
