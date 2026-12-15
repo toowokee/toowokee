@@ -22,6 +22,9 @@ I'm a Sr. Developer at Creed Talent Agency. I work on open source full-time, bui
   <a href="https://www.rust-lang.org/">
   <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust"/>
 </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
+  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML"/>
+</a>
 </p>
 
 **DevOps & Cloud**
