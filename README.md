@@ -25,6 +25,9 @@ I'm a Sr. Developer at Creed Talent Agency. I work on open source full-time, bui
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
   <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML"/>
 </a>
+  <a href="https://dotnet.microsoft.com/">
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET"/>
+</a>
 </p>
 
 **DevOps & Cloud**
